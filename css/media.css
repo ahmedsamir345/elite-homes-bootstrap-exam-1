@@ -1,0 +1,150 @@
+/* NAV BAR media */
+
+@media (max-width: 992px){
+    
+    .navbar-collapse .nav-link.active::before{
+        width: 0%;
+    }
+    nav .nav-link:hover::before{
+    width: 0%;
+}
+    .navbar .navbar-collapse .nav-item .nav-link:hover{
+        background-color:#F5F3FF;
+        color: #7406E5 ;
+    }
+    nav .nav-link.active{
+    --bs-navbar-active-color: (inherit);
+    font-weight: normal;
+}
+
+}
+
+
+
+/* HERO SECTION media */
+
+@media (max-width: 992px){
+    .row{
+    width: 45rem;
+}
+    .home-section .fisrt-part>div{
+        width: 100%;
+
+    }
+    .home-section .fisrt-part:first-child{
+        width: 100%;
+
+    }
+    .home-section .second-part>div{
+        width: 48%;
+    }
+    .home-section .third-part>div{
+        width: 48%;
+    }
+    .home-section .third-part{
+        align-content: space-between;
+        gap: 5px;
+    }
+    .home-section img{
+        transform: scaleY(1.5);
+    }
+
+}
+
+
+
+/* Featured Properties media */
+@media (max-width: 992px){
+    .f-pro-sec .cards-container{
+        flex-wrap: wrap;
+    }
+    .f-pro-sec .cards-container .card{
+        width: 100vw ;
+    }
+}
+@media (min-width: 1500px){
+    .f-pro-sec .container{
+        min-width: 100vw ;
+    }
+}
+
+/* Services  media */
+@media (max-width: 992px){
+    .services-section  .tab-pane>div{
+        flex-wrap: wrap ;
+    }
+    .services-section  .tab-pane .d-flex .w-49{
+        width: 100%;
+    }
+}
+
+
+/*     Client Media   */
+
+
+@media ( max-width: 992px){
+    #investing-tab-pane .ser-img-container div , #commercial-tab-pane .ser-img-container div {
+        top: 460px;
+    }
+}
+@media (max-width: 786px){
+    .carousel-control-prev , .carousel-control-next{
+        display: none;
+    }
+    .services-section  .tab-pane .d-flex .w-49{
+        width: 100%;
+    }
+    #selling-tab-pane .ser-img-container div, #renting-tab-pane .ser-img-container div , #buying-tab-pane .ser-img-container div{
+        top: 200px;
+    }
+    #investing-tab-pane .ser-img-container div , #commercial-tab-pane .ser-img-container div {
+        top: 300px;
+    }
+}
+
+/*     faq Media   */
+
+@media ( max-width: 992px){
+
+    .faq-sec .dropdown-item{
+        min-width: 90%;
+
+    }
+    .faq-sec .dropdown-center .btn{
+        width: 90vw;
+    }
+}
+
+
+/*     Contact Media   */
+
+@media ( max-width: 992px){
+    .contact-first>div{
+        width: 48%;
+    }
+    .contact-second .left-con,.right-con{
+        width: 100%;
+    }
+}
+@media ( max-width: 786px){
+    .contact-first>div{
+        width: 100%;
+    }
+}
+
+/*     Contact Media   */
+
+
+@media ( max-width: 786px){
+    footer>div {
+        justify-content: center;
+        text-align: center;
+    }
+    footer div div,p,h2{
+       width: 100%;
+    }
+    footer div div{
+        justify-content: center;
+    }
+}
+
